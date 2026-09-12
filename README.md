@@ -129,3 +129,7 @@ SOSync/
 ├── package.json
 ├── vite.config.js
 └── README.md
+
+## My Contribution
+
+- Project development and documentation
