@@ -1,135 +1,293 @@
 # 🚨 SOSync – Smart Emergency Response & Coordination System
 
-SOSync is a React-based Smart Emergency Response & Coordination System designed as an academic prototype for improving the coordination of emergency incidents, response units, and hospitals.
+SOSync is a web-based Smart Emergency Response & Coordination System designed to improve the coordination of emergency incidents, response units, and hospitals.
 
-The system provides a centralized interface for reporting emergencies, prioritizing incidents, coordinating emergency resources, recommending suitable hospitals, visualizing routes, and monitoring the response lifecycle.
+Developed as an academic project, SOSync provides a centralized platform where emergency incidents can be reported, prioritized, and coordinated through an interactive command center. It also includes intelligent hospital recommendations, emergency resource visualization, route monitoring, and response analytics.
 
-## 🎯 Project Objective
+The project focuses on making emergency information easier to access, understand, and coordinate through a modern and responsive web application.
 
-The objective of SOSync is to provide a unified emergency coordination platform that can help organize emergency information and support faster, more informed response coordination.
+---
+
+## 🎯 Project Objectives
+
+- Provide a centralized platform for emergency reporting and coordination.
+- Organize incidents according to their urgency and priority.
+- Support the coordination of ambulances, police units, and fire services.
+- Recommend suitable hospitals based on emergency requirements.
+- Visualize emergency incidents and response resources on an interactive map.
+- Maintain emergency records and response history.
+- Demonstrate how web technologies and database systems can support emergency coordination.
 
 ### Core Workflow
 
 **Report → Prioritize → Coordinate → Recommend → Route → Monitor → Resolve → Analyze**
 
+---
+
 ## ✨ Key Features
 
-- 🚨 Emergency incident reporting
-- ⚡ Emergency priority classification
-- 🚑 Ambulance coordination and tracking
-- 👮 Police unit coordination
-- 🚒 Fire & rescue service coordination
-- 🏥 Intelligent hospital recommendation
-- 🗺️ Interactive Chandigarh map
-- 📍 Emergency resource location visualization
-- 🛣️ Route visualization
-- ⏱️ Estimated response and hospital ETA
-- 📋 Emergency timeline and history
-- 📊 Response analytics and dashboard
-- 🔔 Emergency notifications
-- 🔎 Search and filtering
-- 📱 Responsive user interface
-- 💾 Local storage for prototype data
+### 🚨 Emergency Management
+- Emergency incident reporting.
+- Structured collection of reporter and incident information.
+- Emergency priority classification.
+- Emergency status monitoring.
+- Incident history and timeline.
+
+### 🚑 Emergency Resource Coordination
+- Ambulance coordination.
+- Police unit coordination.
+- Fire and rescue service coordination.
+- Resource availability visualization.
+- Response-unit recommendation.
+
+### 🏥 Intelligent Hospital Recommendation
+- Hospital recommendations based on emergency requirements.
+- Medical facility and specialty matching.
+- Hospital availability information.
+- Distance and estimated travel time considerations.
+- Hospital suitability scoring.
+- Hospital image integration using Supabase Storage.
+
+### 🗺️ Interactive Command Center
+- Interactive Chandigarh map.
+- Emergency incident markers.
+- Hospital and response-resource visualization.
+- Route visualization.
+- Simulated movement and ETA updates.
+
+### 📊 Monitoring and Analytics
+- Emergency dashboard.
+- Emergency response history.
+- Status tracking.
+- Notifications.
+- Search and filtering.
+- Response analytics.
+
+### 🔐 Authentication and Access Control
+- Citizen registration and login.
+- Officer registration and login.
+- Officer application approval workflow.
+- Administrator access.
+- Role-based access and protected routes.
+
+---
 
 ## 🏥 Intelligent Hospital Recommendation
 
-A key feature of SOSync is its hospital recommendation system.
+One of the main features of SOSync is its intelligent hospital recommendation system.
 
-Instead of simply displaying the nearest hospital, the prototype considers factors such as:
+Instead of selecting a hospital based only on geographical distance, the system considers multiple factors:
 
-- Emergency type
-- Required medical facility/specialty
-- Simulated hospital availability
-- Distance
-- Estimated travel time
-- Hospital suitability score
+- Emergency category.
+- Required medical facilities.
+- Hospital availability.
+- Distance.
+- Estimated travel time.
+- Hospital suitability.
 
-The system then presents the recommended hospital along with the factors contributing to the recommendation.
+The objective is to recommend a hospital that is appropriate for the reported emergency rather than simply choosing the nearest facility.
 
-> **Note:** Hospital recommendations in this academic prototype are simulated and are not intended to replace professional medical or emergency-dispatch decisions.
+> **Important:** Hospital recommendations are decision-support suggestions based on available project data. They are not medical diagnoses or replacements for professional medical decisions.
+
+---
 
 ## 🗺️ Interactive Emergency Map
 
-SOSync uses an interactive map interface to visualize:
+SOSync uses **Leaflet.js** and **OpenStreetMap** to provide an interactive map-based view of emergency coordination.
 
-- Emergency incidents
+The map can display:
+
+- Emergency incidents.
+- Ambulances.
+- Hospitals.
+- Police units.
+- Fire stations.
+- Emergency response routes.
+
+The prototype also demonstrates simulated vehicle movement, ETA updates, and emergency status changes.
+
+---
+
+## 🔐 Authentication and Database Integration
+
+SOSync uses **Supabase** for backend services and database integration.
+
+### Supabase Features
+
+- **Supabase Authentication:** Handles user registration and login.
+- **PostgreSQL:** Stores structured application data.
+- **Row Level Security (RLS):** Provides database-level access control.
+- **Supabase Storage:** Stores and serves hospital images.
+- **Role and approval management:** Supports different access levels and officer application approval.
+
+### Database Entities
+
+The database is designed to support SOSync's main entities, including:
+
+- Users
+- Officers
+- Emergency Requests
+- Medical Facilities
 - Ambulances
-- Police units
-- Fire stations
-- Hospitals
-- Emergency routes
+- Hospital Availability
+- Responses
+- Routes
+- Locations
 
-The prototype can simulate real-time changes such as vehicle movement, ETA updates, status changes, and route visualization.
+Database schema, security policies, seed data, and storage configuration are maintained in the `supabase/sosync/` directory.
+
+---
 
 ## 🛠️ Technology Stack
 
 ### Frontend
-
 - React.js
 - JavaScript (ES6+)
 - HTML5
 - CSS3
 - React Router
+- Vite
+
+### Mapping
 - Leaflet.js
 - OpenStreetMap
 
-### Data & Browser Technologies
+### Backend and Database
+- Supabase
+- PostgreSQL
+- Supabase Authentication
+- Supabase Storage
+- Row Level Security (RLS)
 
-- JSON
-- LocalStorage
-- Fetch API
-- Browser APIs
-
-### Development Tools
-
-- VS Code
-- Vite
+### Development and Deployment
+- Visual Studio Code
 - Git
 - GitHub
 - Vercel
+- npm
 
-## ⚛️ React Concepts Used
+---
 
-The project demonstrates several React concepts, including:
+## ⚛️ React Concepts Demonstrated
 
-- Components
-- JSX
-- Props
-- State management
+The project demonstrates practical use of React concepts, including:
+
+- Components and JSX.
+- Props and state management.
+- React Hooks.
 - `useState`
 - `useEffect`
 - `useRef`
 - `useMemo`
 - `useCallback`
-- Conditional rendering
-- List rendering
-- Reusable components
-- Custom hooks
-- React Router
-- Dynamic routes
-- Protected routes
+- Conditional rendering.
+- List rendering.
+- Reusable components.
+- Custom hooks.
+- React Router.
+- Dynamic routes.
+- Protected routes.
+- Context-based state management.
 
-## 💻 Project Structure
+---
+
+## 📂 Project Structure
 
 ```text
 SOSync/
 │
 ├── public/
+│   └── hospital-illustrations/
 │
 ├── src/
-│   ├── components/
-│   ├── pages/
-│   ├── hooks/
-│   ├── data/
-│   ├── utils/
 │   ├── assets/
+│   ├── components/
+│   ├── contexts/
+│   ├── data/
+│   ├── hooks/
+│   ├── pages/
+│   ├── utils/
 │   ├── App.jsx
 │   └── main.jsx
 │
+├── supabase/
+│   └── sosync/
+│       ├── 01_sosync_schema.sql
+│       ├── 02_sosync_rls_policies.sql
+│       ├── 03_sosync_seed_data.sql
+│       └── 04_sosync_storage.sql
+│
+├── .gitignore
+├── index.html
 ├── package.json
+├── package-lock.json
 ├── vite.config.js
+├── vercel.json
 └── README.md
+```
 
-## My Contribution
+*Note: This structure highlights the main project directories. Individual files and folders may vary as the project evolves.*
 
-- Project development and documentation
+---
+
+## 🚀 Deployment
+
+SOSync is deployed using **Vercel**, with GitHub used for source-code management.
+
+**Live Project:** https://so-sync.vercel.app
+
+---
+
+## ⚠️ Project Scope and Limitations
+
+SOSync is an academic emergency-response coordination project.
+
+- Emergency movement and telemetry may be simulated rather than obtained from real vehicles.
+- Hospital availability depends on the data available in the project database.
+- Route visualization does not imply integration with official emergency dispatch services.
+- SOSync is not a replacement for India's ERSS-112 emergency service.
+- Hospital recommendations are decision-support suggestions, not medical diagnoses.
+- Actual emergency dispatch, verified live hospital capacity, and real-time GPS require integration with authorized external services.
+
+---
+
+## 🔮 Future Enhancements
+
+Potential future improvements include:
+
+- Real-time GPS tracking of emergency vehicles.
+- Integration with authorized emergency-service APIs.
+- Verified live hospital availability and bed-capacity feeds.
+- Real-time notifications and event updates.
+- Advanced emergency analytics and heatmaps.
+- Improved resource allocation algorithms.
+- Audit logging and enhanced security.
+- Mobile application support.
+
+---
+
+## 🎓 Academic Project
+
+**Project Name:** SOSync – Smart Emergency Response & Coordination System
+
+**Domain:** Web Development and Emergency Response Coordination
+
+**Primary Focus:** React, JavaScript, HTML5, CSS3, Database Integration, and Interactive Mapping.
+
+**Deployment Platform:** Vercel
+
+---
+
+## 👥 Contribution
+
+Contributions, suggestions, and improvements are welcome.
+
+For project-related suggestions or issues, please use the GitHub repository's Issues section.
+
+---
+
+<p align="center">
+
+**SOSync – Connecting emergency information, resources, and hospitals for smarter response coordination.** 🚨
+
+</p>
